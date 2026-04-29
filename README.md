@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Mango 🥭
 
-<!--
-**Mangoooboy/Mangoooboy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Firmware Engineer building cool stuff with code, hardware, and curiosity. ⚙️
 
-Here are some ideas to get you started:
+## About Me
+- Currently working as a Firmware Engineer 💻
+- Learning every day and building real-world systems 🚀
+- Interested in Embedded Systems, Robotics, UAVs, IoT, and smart tech 🤖
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- C / C++
+- Python 🐍
+- Git / GitHub
+- Embedded Systems ⚡
+- Firmware Debugging
+- Electronics & Prototyping 🔧
+
+## Projects & Interests
+- Drones / UAV Systems 🚁
+- Robotics Applications 🤖
+- Embedded Product Development 📟
+- Intelligent Hardware Ideas 🧠
+
+## Current Mission
+Leveling up engineering skills, turning ideas into working systems, and enjoying the process. 🎯
+
+## Fun Fact
+Powered by curiosity, caffeine ☕, and occasional chaos 😆
